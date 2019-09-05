@@ -3,7 +3,7 @@
  `gesture` has these properties: 
 ``` 
 {
-    direction: 'up|down|left|right|Long Up|Long Down',
+    direction: 'up|down|Left|Right|Long Up|Long Down',
     error: 'if any'
 } 
 ```
