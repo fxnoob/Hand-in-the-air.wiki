@@ -23,7 +23,19 @@ Saving plugin.
 
 After saving plugin.
 ![after save plugin](https://raw.githubusercontent.com/fxnoob/swipe-tabs-chrome-extension/master/screens/aftersaveplugin.png)
-
-
 So this is the way to create a custom gesture handler for any website on this extension.
 
+For tinder web:- 
+
+```
+if (!gesture.error) {
+  var el = null;
+  if (gesture.direction === "Left") {
+    el = document.querySelector('[aria-label="Nope"]');
+    el.click();
+  } else if (gesture.direction === "Right") {
+    el = document.querySelector('[aria-label="Like"]');
+    el.click();
+  }
+}
+```
