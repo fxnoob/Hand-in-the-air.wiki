@@ -1,0 +1,1 @@
+Create directory name with domain name for what you are creating the plugin. eg. for `https://google.com` create directory `google.com` and create file named as `plugin_{your_github_handle.js}` in that directory.
