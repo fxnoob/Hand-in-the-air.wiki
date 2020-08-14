@@ -6,7 +6,7 @@ first one is for `Hand gesture ` and second one is for `voice input`.
 
 hand gesture scripts are those scripts which are invoked by hand gesture recognition callback, and its callback has access to hand movement direction, so based upon current tab url, you can run your script and have access to hand movement direction. 
 
-**How to create Hand Gesture Scripts?**
+[How to create Hand Gesture Scripts?](https://github.com/fxnoob/Hand-in-the-air/wiki/Hand-gesture-Plugins-%7C-Scripts)
 
 
 **Voice Input**:- 
